@@ -1,0 +1,9 @@
+[SYSTEM EXPORT - BATCH 01]
+Ref: INV-401 | Date: 2026-05-14 | Client:  oakridge medical group  | Email: Billing@OakridgeMed.co.uk | Amount: £450.00
+Noise line: --- connection verified ---
+Ref: INV-402 | Date: 2026-05-14 | Client: HARBOUR VIEW CLINIC | Email: Accounts@HarbourClinic.org | Amount: £1,120.50
+Ref: INV-401 | Date: 2026-05-14 | Client:  oakridge medical group  | Email: Billing@OakridgeMed.co.uk | Amount: £450.00
+
+[SYSTEM EXPORT - BATCH 02]
+Corrupted entry skipped automatically by pattern matcher...
+Ref: INV-403 | Date: 2026-05-15 | Client:  thames   valley associates | Email: Admin@ThamesValley.co.uk | Amount: £315.75
